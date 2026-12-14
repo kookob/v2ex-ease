@@ -3,6 +3,7 @@
   "name": "V2EX Ease",
   "version": "1.0.0",
   "description": "V2EX 增强：@用户/楼层悬浮预览、头像信息卡、base64 自动解码、屏蔽广告",
+  "icons": { "16": "icons/icon16.png", "48": "icons/icon48.png", "128": "icons/icon128.png" },
   "permissions": ["declarativeNetRequest"],
   "declarative_net_request": {
     "rule_resources": [{ "id": "block_ads", "enabled": true, "path": "rules.json" }]
